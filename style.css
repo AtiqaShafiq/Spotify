@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&family=Varela+Round&display=swap');
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f3ef;
+    font-family: 'Varela Round', sans-serif;
+}
+
+/* Navbar */
+nav {
+    background-color: black;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    width: 100%;
+    padding: 0 20px;
+}
+
+nav ul li {
+    padding: 0 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+nav ul li:hover {
+    color: #1db954;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.4rem;
+    margin-right: auto;
+}
+
+.brand img {
+    width: 45px;
+    margin-right: 10px;
+}
+
+/* Container */
+.container {
+    background: url('bg.jpg') no-repeat center center/cover;
+    color: white;
+    width: 75%;
+    margin: 40px auto 130px auto;
+    border-radius: 12px;
+    padding: 40px;
+    min-height: 70vh;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.container h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #1db954;
+    margin-bottom: 20px;
+}
+
+/* Scrollable Song List */
+.songItemContainer {
+    margin-top: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.songItemContainer::-webkit-scrollbar {
+    width: 6px;
+}
+.songItemContainer::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 10px;
+}
+.songItemContainer::-webkit-scrollbar-thumb:hover {
+    background-color: #888;
+}
+
+/* Song Items */
+.songItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+    padding: 8px 15px;
+    margin: 10px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.songItem img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.songName {
+    flex: 1;
+    margin-left: 15px;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.timestamp {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+}
+
+.songlistplay i {
+    color: #1db954;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.songlistplay i:hover {
+    transform: scale(1.2);
+}
+
+/* Bottom Player */
+.bottom {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.5);
+}
+
+#myProgressBar {
+    width: 80%;
+    margin: 8px 0;
+    height: 5px;
+    accent-color: #1db954;
+    cursor: pointer;
+}
+
+.icons {
+    display: flex;
+    gap: 25px;
+    margin-top: 5px;
+}
+
+.icons i {
+    color: #1db954;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.icons i:hover {
+    transform: scale(1.2);
+}
+
+.songInfo {
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+}
+
+.songInfo img {
+    opacity: 0;
+    transition: opacity 0.3s ease-in;
+}
